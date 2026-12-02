@@ -581,3 +581,9 @@ checkout =
 	cd free-standing-tank-enclosure
 	git remote add peterpolidoro git@github.com:peterpolidoro/free-standing-tank-enclosure.git
 	git remote add jet git@github.com:janelia-experimental-technology/free-standing-tank-enclosure.git
+
+[pi-stage]
+checkout =
+	git clone 'git@github.com:peterpolidoro/pi-stage.git' 'pi-stage'
+	cd pi-stage
+	git remote add peterpolidoro git@github.com:peterpolidoro/pi-stage.git
