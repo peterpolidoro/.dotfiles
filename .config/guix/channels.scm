@@ -10,8 +10,8 @@
 ;; migration plan in orb-weaver-context/.agents/PLANS.md, and adopt a new Guix
 ;; commit only after `guix weather` shows substitutes for the heavy tiers.
 ;;
-;; Pins as of 2026-11-17: advance guix-agent-tools to 42ac39a (0.4.4)
-;; for Codex 0.169.0, Claude Code 2.1.326, and Pixi 0.84.2. Retain Guix
+;; Pins as of 2026-12-07: advance guix-agent-tools to b17339f (0.4.4)
+;; for Codex 0.174.0, Claude Code 2.1.337, and Pixi 0.86.0. Retain Guix
 ;; dd8c1c5 and the other existing channel pins, including emacs-config-peter
 ;; b54187b: public 1.8.5, personal 1.12.10, and email 1.2.5, with the
 ;; startup garbage-collection and vterm responsiveness fixes.
@@ -47,7 +47,7 @@
   (name 'guix-agent-tools)
   (url "https://codeberg.org/orb-weaver/guix-agent-tools.git")
   (branch "main")
-  (commit "42ac39ac1f0264147f47dc8f75c7e00a4a85599d"))
+  (commit "b17339f6a48ea11bb8473f006cc262c05de2f58a"))
  (channel
   (name 'orb-weaver-context)
   (url "https://codeberg.org/orb-weaver/orb-weaver-context.git")
