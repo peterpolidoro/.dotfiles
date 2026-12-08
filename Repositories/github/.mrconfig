@@ -587,3 +587,9 @@ checkout =
 	git clone 'git@github.com:peterpolidoro/pi-stage.git' 'pi-stage'
 	cd pi-stage
 	git remote add peterpolidoro git@github.com:peterpolidoro/pi-stage.git
+
+[janelia-cpg]
+checkout =
+	git clone 'git@github.com:peterpolidoro/janelia-cpg.git' 'janelia-cpg'
+	cd janelia-cpg
+	git remote add peterpolidoro git@github.com:peterpolidoro/janelia-cpg.git
