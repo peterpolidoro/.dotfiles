@@ -593,3 +593,9 @@ checkout =
 	git clone 'git@github.com:peterpolidoro/janelia-cpg.git' 'janelia-cpg'
 	cd janelia-cpg
 	git remote add peterpolidoro git@github.com:peterpolidoro/janelia-cpg.git
+
+[job-applications]
+checkout =
+	git clone 'git@github.com:peterpolidoro/job-applications.git' 'job-applications'
+	cd job-applications
+	git remote add peterpolidoro git@github.com:peterpolidoro/job-applications.git
