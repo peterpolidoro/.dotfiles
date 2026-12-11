@@ -599,3 +599,9 @@ checkout =
 	git clone 'git@github.com:peterpolidoro/job-applications.git' 'job-applications'
 	cd job-applications
 	git remote add peterpolidoro git@github.com:peterpolidoro/job-applications.git
+
+[danionella-imaging-apparatus]
+checkout =
+	git clone 'git@github.com:peterpolidoro/danionella-imaging-apparatus.git' 'danionella-imaging-apparatus'
+	cd danionella-imaging-apparatus
+	git remote add peterpolidoro git@github.com:peterpolidoro/danionella-imaging-apparatus.git
